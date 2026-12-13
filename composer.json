@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": ">=8.5 <8.7",
-        "kinetis/mcp-protocol": "dev-main",
+        "kinetis/mcp-protocol": "^1.2.0",
         "composer-runtime-api": "^2.0",
         "symfony/http-client": "^8.2.1",
         "symfony/http-client-contracts": "^3.8.1"
@@ -33,12 +33,6 @@
     },
     "bin": [
         "bin/kinetis-mcp-docs"
-    ],
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../mcp-protocol"
-        }
     ],
     "config": {
         "sort-packages": true,
